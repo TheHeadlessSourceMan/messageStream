@@ -1,0 +1,19 @@
+[project]
+name="fileSourcePlugin"
+version="1.0.0.0"
+description = "Plugin to get messages from a json file or standard input"
+readme="README.md"
+requires-python = ">= 3.8"
+authors = [{name = "KC Eilander"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords=[]
+
+[tool.setuptools.package-dir]
+stdoutSinkPlugin = "."
+
+[project.urls]
+Homepage="https://github.com/TheHeadlessSourceMan/messageStream/tree/main/plugins/fileSourcePlugin"
+
+[project.entry-points."codeTools.plugin.source"]
+fileSourcePlugin='fileSourcePlugin:FileSourcePlugin'

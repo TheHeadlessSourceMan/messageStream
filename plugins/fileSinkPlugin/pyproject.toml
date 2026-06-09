@@ -1,0 +1,19 @@
+[project]
+name="fileSinkPlugin"
+version="1.0.0.0"
+description = "Plugin to dump messages to a file or standard output"
+readme="README.md"
+requires-python = ">= 3.8"
+authors = [{name = "KC Eilander"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords=[]
+
+[tool.setuptools.package-dir]
+fileSinkPlugin = "."
+
+[project.urls]
+Homepage="https://github.com/TheHeadlessSourceMan/messageStream/tree/main/plugins/fileSinkPlugin"
+
+[project.entry-points."messageStream.plugin.sink"]
+fileSinkPlugin='fileSinkPlugin:FileSinkPlugin'
